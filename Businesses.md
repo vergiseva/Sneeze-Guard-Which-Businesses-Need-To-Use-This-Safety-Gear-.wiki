@@ -10,15 +10,19 @@ Businesses to benefit from the guards:
 Most businesses leverage public dealings wherein the employees need to deal with the public several times, such as in restaurants, offices, grocery stores, retail outlets, and salons. Here is what you need to know.
 
 •	Restaurants
+
 One of the [business establishments](https://www.forbes.com/sites/forbesrealestatecouncil/2020/06/15/design-imperatives-for-the-post-pandemic-office/?sh=69ea3037747a) that is going to benefit immensely from the barriers is restaurants.  With the guards placed in strategic locations, the restaurant owners can keep the food items safe and prevent the respiratory droplets from transmission when customers pay at the counter. More than the bigger eating places; the smaller eateries need to focus on this safety tool. The buffet area, in particular, can benefit immensely from the sneeze guards. 
 
 •	Gymnasiums and fitness centers
+
 People going to the gyms regularly to stay fit stay at high risk during the pandemic. It’s true that germs circulate inside gyms when people practice on the equipment. Besides maintaining the mandates of social distancing, an added protection is essential at the reception. Therefore, [installing a sneeze guard in the reception area](https://www.bannerbuzz.com.au/sneeze-guards) of the gym is essential. 
+
 •	Grocery stores
 
 The risk of getting the infection is very high in grocery stores where the employees and customers are at equal risk. The area of the store where the cashier exchanges money with customers is one of the most vulnerable places. However, installing sneeze guards can reduce the tendency of transmission of germs and keep the employees and the customers safe from the virus.
 
 •	Offices
+
 Any enclosed area is unsafe for people during the global pandemic. Therefore, those offices where air conditioning systems work continuously make it easy for germs to circulate. Installing sneeze guards in all those areas where the employees come into close contact with the customers is one of the most viable options of protection.
  
 Safety is the key
